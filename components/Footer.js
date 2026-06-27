@@ -47,15 +47,7 @@ export default function Footer() {
             🔒 All processing is local — files never leave your device
           </span>
 
-          <a
-            href="https://digitalheroesco.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="btn-accent"
-            style={{ fontSize: '1rem', padding: '0.625rem 1.375rem' }}
-          >
-            Built for Digital Heroes
-          </a>
+
         </div>
       </div>
     </footer>
