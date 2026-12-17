@@ -34,12 +34,6 @@ Most free PDF tools online require you to upload your files to a third-party ser
 
 ---
 
-## Built With AI
-
-This project was built using **[Google Antigravity](https://deepmind.google)** with **Claude Sonnet 4.6** as the AI coding assistant.
-
----
-
 ## Getting Started
 
 Clone the repo and run it locally:
