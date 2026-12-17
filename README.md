@@ -2,7 +2,7 @@
 
 > A privacy-first PDF toolkit that processes everything locally in the browser — no server uploads, ever.
 
-🔗 **Live Demo:** _[coming soon — link will be added after Vercel deployment]_
+🔗 **Live Demo:** _[https://pdf-bench.vercel.app/]_
 
 ---
 
